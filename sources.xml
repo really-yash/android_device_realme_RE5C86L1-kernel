@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="re5c86l1-realme" fetch="https://github.com/realme-kernel-opensource/" />
+  <project remote="re5c86l1-realme" path="kernel/realme/RE5C86L1"
+           name="realme_narzo70_narzo70pro_12_P15G-11pro5G-11pro_plus5G-AndroidV-vendor-source"
+           revision="b28a334a4c87797a506411c70556286941213322" upstream="refs/heads/master" />
+  <project remote="re5c86l1-realme" path="kernel/realme/RE5C86L1/kernel-6.6"
+           name="realme_narzo70_narzo70pro_12_P15G-11pro5G-11pro_plus5G-AndroidV-kernel-source"
+           revision="3f8c67924fc9742e1be26581f5af6e9658598607" upstream="refs/heads/master" />
+</manifest>

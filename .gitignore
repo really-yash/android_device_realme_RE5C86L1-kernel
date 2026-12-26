@@ -1,0 +1,6 @@
+# Only tooling and documentation belong in git.
+/*
+!/.gitignore
+!/README.md
+!/import-kernel.py
+!/sources.xml
